@@ -1,1 +1,3 @@
-Welcome to the fhnw-stocks-tracker wiki!
+Welcome to the stocks-tracker wiki!
+
+Please check the navigation bar for more pages.
