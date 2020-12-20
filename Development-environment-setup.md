@@ -11,9 +11,7 @@ To test the code:
 
 In the frontend use:
 
-```
-yarn start
-```
+Open the file in the browser, or run it if the IDE supports such a functionality.
 
 In the backend use:
 
@@ -21,4 +19,4 @@ In the backend use:
 ./gradlew bootRun
 ```
 
-If Docker is installed, it is also possible to start everything by issuing the command `docker-compose up` and close it with `CTRL + C`
+If `Docker` is installed, it is also possible to start everything by issuing the command `docker-compose up` and close it with `CTRL + C`
