@@ -1,7 +1,5 @@
 For the client you need:
 
-* Node.js ([Download here](https://nodejs.org/en/))
-* Yarn ([Download here](https://classic.yarnpkg.com/en/docs/install#windows-stable))
 * Any IDE (VS Code, WebStorm, etc.)
 
 For the API you need:
@@ -22,3 +20,5 @@ In the backend use:
 ```
 ./gradlew bootRun
 ```
+
+If Docker is installed, it is also possible to start everything by issuing the command `docker-compose up` and close it with `CTRL + C`
