@@ -1,3 +1,5 @@
+The server uses `Docker` to run the application. By creating the file the template below and running `docker-compose up` (or `docker-compose up -d` for running in the background), the server can be started. It might need to be restarted once, as the application starts quickly, even before the database is fully ready.
+
 `docker-compose.yml`
 ```yaml
     version: "3.2"
